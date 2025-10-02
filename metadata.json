@@ -1,0 +1,7 @@
+{
+  "name": "Customer 360",
+  "description": "A comprehensive CRM for insurance agents to manage customers, policies, and opportunities. Features include customer profiling, renewal tracking, cross-sell opportunities, and communication tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
